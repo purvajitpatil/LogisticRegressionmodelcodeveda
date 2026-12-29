@@ -25,6 +25,8 @@ It also has helpers for feature importance, correlations and data-quality report
 | Gradient boosting | 0.900 | 0.900 | 0.967 ± 0.017 |
 | Random forest | 0.900 | 0.900 | 0.950 ± 0.017 |
 
+![Bar chart of test accuracy for the six models](images/model-accuracy.png)
+
 Iris is small and easy, and the test set is only a fraction of it, so the differences between the models are within noise.
 
 ## Run it
