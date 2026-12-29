@@ -1,73 +1,32 @@
-# 📊 Logistic Regression Model - NLP Sentiment Classification
+# Classification Workbench
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)](https://jupyter.org/)
-[![Scikit-Learn](https://img.shields.io/badge/ML-ScikitLearn-green)](https://scikit-learn.org/)
-[![Status](https://img.shields.io/badge/Project-Active-success)]()
+**A Colab notebook that takes a CSV file, prepares the data, and compares six classification models, including logistic regression.** Made as a task for the Codeveda internship.
 
----
+`Python` `scikit-learn` `pandas` `Matplotlib` `Google Colab`
 
-## 📖 Project Overview
-This project demonstrates **Sentiment Classification** using **Logistic Regression**.  
-The notebook walks through:
-- ✅ Data preprocessing  
-- ✅ Feature extraction with **TF-IDF Vectorizer**  
-- ✅ Training Logistic Regression model  
-- ✅ Evaluating accuracy and performance  
+## What it does
 
----
+1. Reads an uploaded CSV file and reports column types and missing values.
+2. Fills missing values, encodes text columns and finds the target column.
+3. Trains the models and compares them with cross-validation.
+4. Plots the results and names the best model.
 
-## 📂 Repository Contents
-- `Task3_NLP_Full_Colab.ipynb` → Full Google Colab notebook with code  
-- `README.md` → Project documentation  
+It also has helpers for feature importance, correlations and data-quality reports, and can handle regression targets.
 
----
+## Result on the Iris dataset
 
-## ⚡ How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/poorvjeet/LogisticRegressionmodel.git
-   cd LogisticRegressionmodel
-Install required dependencies:
+150 flowers, 3 species. These are the scores saved in the notebook.
 
-bash
-Copy code
-pip install pandas numpy matplotlib scikit-learn transformers datasets
-Open the notebook:
+| Model | Test accuracy | F1 | Cross-validation accuracy |
+|---|:-:|:-:|:-:|
+| **SVM** | **0.967** | **0.967** | 0.967 ± 0.031 |
+| Logistic regression | 0.933 | 0.933 | 0.958 ± 0.026 |
+| K-nearest neighbours | 0.933 | 0.933 | 0.967 ± 0.031 |
+| Gradient boosting | 0.900 | 0.900 | 0.967 ± 0.017 |
+| Random forest | 0.900 | 0.900 | 0.950 ± 0.017 |
 
-bash
-Copy code
-jupyter notebook Task3_NLP_Full_Colab.ipynb
-or run directly in Google Colab.
+Iris is small and easy, and the test set is only a fraction of it, so the differences between the models are within noise.
 
-📊 Example Workflow
-Load dataset
+## Run it
 
-Clean and preprocess text
-
-Convert text to numerical features with TF-IDF
-
-Train Logistic Regression model
-
-Evaluate accuracy and visualize results
-
-✨ Future Improvements
-Add support for deep learning models (BERT, LSTM)
-
-Build a small web app using Streamlit or Flask
-
-Add dataset link for reproducibility
-
-👨‍💻 Author
-Purvajit Patil
-📧 poorvjeet01@gmail.com
-🌐 GitHub Profile
-
-⭐ If you like this project, don’t forget to star the repo!
-
-
----
-
-⚡ This will give your repo a **professional GitHub look** with badges, emojis, and clear structure.  
-
-👉 Do you want me to **save this automatically as `README.md`** and include it in your Git commit/push sequence so you don’t have to type it manually?
+Open [`finalregressionmodelcodeveda3.ipynb`](finalregressionmodelcodeveda3.ipynb) in Google Colab, run the cell, answer `y`, and upload a CSV file. The upload step uses Colab, so it does not work in plain Jupyter.
